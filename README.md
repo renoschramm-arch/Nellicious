@@ -34,6 +34,7 @@ Weitere Skripte:
 ```bash
 npm run build   # TypeScript-Build (tsc -b) + Vite-Build
 npm run lint    # oxlint
+npm test        # Smoke-Test gegen den Build in dist/ (vorher npm run build)
 npm run preview # Produktions-Build lokal ansehen
 ```
 
@@ -61,7 +62,7 @@ Stand: Dezember 2026. Zuletzt umgesetzt wurden u. a. Push-Erinnerungen, Rezept-B
 
 Nächste sinnvolle Schritte:
 
-- CI einrichten: Build + Lint bei jedem Push/Pull Request, dazu wenige Smoke-Tests für die wichtigsten Wege (Login, Mahlzeit loggen, Rezept öffnen). Aktuell gibt es noch kein Test-Skript.
+- CI läuft (`.github/workflows/ci.yml`): Build, Lint und Smoke-Test bei jedem Push auf `main` und jedem Pull Request. Als Nächstes wären echte Tests für Login, Mahlzeit loggen und Rezept öffnen sinnvoll.
 - Default-Branch des Repos auf `main` umstellen (aktuell noch ein alter Arbeits-Branch), damit neue Arbeit nicht am falschen Branch landet.
 - Dependencies und Supabase-Stand nach der Pause seit Oktober 2026 prüfen.
 - Feedback aus der App auswerten und daraus die nächste Feature-Priorität ableiten.
