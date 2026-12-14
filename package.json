@@ -11,6 +11,7 @@
     "build": "tsc -b && vite build",
     "postbuild": "node scripts/copy-spa-fallback.mjs",
     "lint": "oxlint",
+    "test": "node scripts/smoke-test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
